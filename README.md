@@ -39,4 +39,4 @@ Analisis:
 - Keterbatasan: hanya 3 epoch, gambar 128x128, dilatih di CPU.
 
 ## Demo Langsung
-(isi dengan link Streamlit setelah deploy)
+https://lungscan-ai-petvx7d9lf2gdvwqsve7ts.streamlit.app
