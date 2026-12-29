@@ -32,6 +32,10 @@ Evaluasi pada 3.175 gambar data test:
 | CNN buatan sendiri | 0,707 | 0,669 | 0,640 | 0,640 | 0,771 | 0,625 |
 | MobileNetV2 | 0,846 | 0,827 | 0,803 | 0,843 | 0,873 | 0,788 |
 
+![Perbandingan F1-score](perbandingan_f1.png)
+
+![Confusion matrix](confusion_matrix.png)
+
 Analisis:
 - MobileNetV2 unggul di semua kelas karena memakai transfer learning (bobot ImageNet), sedangkan CNN dilatih dari nol hanya 3 epoch.
 - Pada MobileNetV2, Viral Pneumonia punya recall 0,995 tetapi presisi 0,653, efek class weight yang besar pada kelas langka.
